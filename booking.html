@@ -1,0 +1,324 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking | Syafgraphy Photography</title>
+  <meta name="description" content="Book your Sports, Wedding, Event, Convocation, or Portrait photography session with Syafgraphy in Penang and Northern Malaysia. 20% deposit to lock your date." />
+  <meta name="keywords" content="Syafgraphy booking, book photographer Penang, wedding photography booking, sports coverage Malaysia, deposit 20 percent" />
+  <meta name="author" content="IMD318 KCDIM110 5B Group" />
+  <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div id="header">
+    <h1>Syafgraphy</h1>
+    <p>Capturing Authentic Moments &bull; Penang &amp; Northern Malaysia (Est. 2023)</p>
+  </div>
+
+  <!-- NAVIGATION BAR (6 MAIN PAGES) -->
+  <div id="nav">
+    <div class="nav-wrapper">
+      <button id="menu-toggle" type="button">Menu &#9776;</button>
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="booking.html" class="active">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div id="main" class="container">
+
+    <!-- 1. BOOKING STEPS -->
+    <div class="section">
+      <h2 style="color:white" class="section-title">Book Your Session</h2>
+      <p style="color:bisque" class="section-subtitle">Submit your event details below to check date availability and lock your slot with Syafgraphy.</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>Step 1: Send Details</h3>
+          <p>Fill in your name, preferred date, service category, and event location in the form below.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2: Confirm Availability</h3>
+          <p>We will verify your chosen date via WhatsApp and confirm the final quote (including any add-ons or outstation travel).</p>
+        </div>
+        <div class="card">
+          <h3>Step 3: 20% Deposit</h3>
+          <p>Secure your date with a 20% deposit. After your shoot, edited photos are delivered via Google Drive.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. INTERACTIVE BOOKING FORM -->
+    <div class="section-grey">
+      <h2 class="section-title">Session Enquiry &amp; Booking Form</h2>
+      <p class="section-subtitle">Fields marked with * are required. Because this is a static website, your validated details will be prepared as a ready-to-send WhatsApp message.</p>
+
+      <div class="form-box">
+        <form id="syaf-booking-form" action="#" method="post">
+
+          <div class="form-group">
+            <label for="syaf-b-name">Full Name *</label>
+            <input type="text" id="syaf-b-name" name="full_name" />
+          </div>
+
+          <div class="form-group">
+            <label for="syaf-b-phone">Phone / WhatsApp Number * (e.g. 0123456789)</label>
+            <input type="text" id="syaf-b-phone" name="phone" />
+          </div>
+
+          <div class="form-group">
+            <label for="syaf-b-email">Email Address *</label>
+            <input type="text" id="syaf-b-email" name="email" />
+          </div>
+
+          <div class="form-group">
+            <label for="syaf-b-service">Photography Service / Package *</label>
+            <select id="syaf-b-service" name="service">
+              <option value="Sports Coverage" selected="selected">Sports Coverage &mdash; From RM150 (90 mins)</option>
+              <option value="Wedding Coverage">Wedding Coverage &mdash; From RM850 (4&ndash;6 hrs)</option>
+              <option value="Event Coverage">Event Coverage &mdash; Custom Quote</option>
+              <option value="Convocation Photography">Convocation Photography &mdash; Custom Quote</option>
+              <option value="Portrait Session">Portrait Session &mdash; Custom Quote</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="syaf-b-date">Preferred Event Date * (e.g. 25 Jan 2027)</label>
+            <input type="text" id="syaf-b-date" name="event_date" />
+          </div>
+
+          <div class="form-group">
+            <label for="syaf-b-location">Event Location / Area * (e.g. George Town, Penang)</label>
+            <input type="text" id="syaf-b-location" name="location" />
+          </div>
+
+          <div class="form-group">
+            <label for="syaf-b-notes">Additional Notes / Add-On Requests (Optional)</label>
+            <textarea id="syaf-b-notes" name="notes" rows="4" cols="40"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="syaf-b-terms" class="checkbox-item" style="font-weight: normal;">
+              <input type="checkbox" id="syaf-b-terms" name="terms" value="agree" /> I understand that a <strong>20% deposit</strong> is required to lock my confirmed date. *
+            </label>
+          </div>
+
+          <!-- VALIDATION ERROR BOX -->
+          <div id="syaf-b-error" style="display: none; border: 1px solid #222222; background-color: #f4f4f4; color: #111111; padding: 12px 15px; margin-bottom: 16px; font-size: 0.9rem;"></div>
+
+          <div style="text-align: center;">
+            <button type="submit" class="btn" style="margin: 4px; cursor: pointer;">Validate &amp; Prepare Booking</button>
+            <button type="reset" id="syaf-b-reset" class="btn btn-outline" style="margin: 4px; cursor: pointer;">Reset Form</button>
+          </div>
+
+        </form>
+
+        <!-- SUCCESS SUMMARY BOX -->
+        <div id="syaf-b-success" class="calc-summary" style="display: none; margin-top: 22px;">
+          <p><strong>Booking Summary Ready!</strong></p>
+          <div id="syaf-b-summary-text" style="margin-top: 8px; font-size: 0.9rem;"></div>
+          <p style="margin-top: 10px; font-size: 0.84rem; color: #555555;">Note: Clicking the button below opens WhatsApp with your details pre-filled. Final pricing and slot availability will be confirmed directly by Syafgraphy.</p>
+          <div style="text-align: center; margin-top: 14px;">
+            <a id="syaf-b-wa-link" href="#" target="_blank" class="btn">Send Booking via WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. QUICK BOOKING REMINDERS -->
+    <div class="section" style="text-align: center;">
+      <h2 style="color:white" class="section-title">Need to Check Rates First?</h2>
+      <p style="color:bisque" class="section-subtitle">Review starting rates, estimate extra hours, or read common questions before sending your enquiry.</p>
+      <a style="color:white" href="packages.html" class="btn" style="margin: 4px;">Open Price Calculator</a>
+      <a style="color:white" href="addons.html" class="btn btn-outline" style="margin: 4px;">View Add-Ons</a>
+      <a style="color:white" href="faq.html" class="btn btn-outline" style="margin: 4px;">Read FAQ</a>
+    </div>
+
+  </div>
+
+  <!-- BACK TO TOP & FLOATING WHATSAPP BUTTON -->
+  <button id="back-to-top" type="button">&uarr; Top</button>
+  <a id="whatsapp-float" href="#" target="_blank">WhatsApp Us</a>
+
+  <!-- FOOTER -->
+  <div id="footer">
+    <p><strong>Syafgraphy</strong> &bull; Penang &amp; Northern Malaysia</p>
+    <p style="margin: 10px 0;">
+      <a href="sports.html">Sports</a> |
+      <a href="event.html">Event</a> |
+      <a href="convocation.html">Convocation</a> |
+      <a href="wedding.html">Wedding</a> |
+      <a href="addons.html">Add-Ons</a> |
+      <a href="testimonials.html">Testimonials</a> |
+      <a href="faq.html">FAQ</a> 
+    </p>
+    <p>
+      Instagram: <a href="https://instagram.com/syafgraphy" target="_blank">@syafgraphy</a> |
+      TikTok: <a href="https://tiktok.com/@syafgraphymy" target="_blank">@syafgraphymy</a> |
+      Email: <a href="mailto:syafgraphy2@gmail.com">syafgraphy2@gmail.com</a>
+    </p>
+    <div class="footer-disclaimer">
+      <p><strong>Academic Disclaimer:</strong> This website is developed strictly for educational purposes as part of the IMD318 group project (UiTM KCDIM110 5B). It is not the official commercial website of Syafgraphy.</p>
+      <p>&copy; 2026 Syafgraphy Project Team (IMD318). Best viewed in Google Chrome, Microsoft Edge, or Mozilla Firefox.</p>
+    </div>
+  </div>
+
+  <script type="text/javascript" src="js/script.js"></script>
+  <script type="text/javascript">
+    //<![CDATA[
+    (function () {
+      var form = document.getElementById("syaf-booking-form");
+      var resetBtn = document.getElementById("syaf-b-reset");
+      var errorBox = document.getElementById("syaf-b-error");
+      var successBox = document.getElementById("syaf-b-success");
+      var summaryDiv = document.getElementById("syaf-b-summary-text");
+      var waLink = document.getElementById("syaf-b-wa-link");
+
+      if (!form) {
+        return;
+      }
+
+      function trimText(str) {
+        return str ? str.replace(/^\s+|\s+$/g, "") : "";
+      }
+
+      function addSummaryLine(parent, label, value) {
+        var p = document.createElement("p");
+        var strong = document.createElement("strong");
+        strong.appendChild(document.createTextNode(label + ": "));
+        p.appendChild(strong);
+        p.appendChild(document.createTextNode(value));
+        p.style.marginTop = "4px";
+        parent.appendChild(p);
+      }
+
+      form.addEventListener("submit", function (e) {
+        if (e && e.preventDefault) {
+          e.preventDefault();
+        }
+
+        var name = trimText(document.getElementById("syaf-b-name").value);
+        var phone = trimText(document.getElementById("syaf-b-phone").value);
+        var email = trimText(document.getElementById("syaf-b-email").value);
+        var service = document.getElementById("syaf-b-service").value;
+        var eventDate = trimText(document.getElementById("syaf-b-date").value);
+        var location = trimText(document.getElementById("syaf-b-location").value);
+        var notes = trimText(document.getElementById("syaf-b-notes").value);
+        var agreed = document.getElementById("syaf-b-terms").checked;
+
+        var errors = [];
+        var phoneDigits = phone.replace(/\D/g, "");
+        var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (name === "") {
+          errors.push("Please enter your full name.");
+        }
+        if (phoneDigits.length < 9) {
+          errors.push("Please enter a valid phone / WhatsApp number (at least 9 digits).");
+        }
+        if (!emailPattern.test(email)) {
+          errors.push("Please enter a valid email address.");
+        }
+        if (eventDate === "") {
+          errors.push("Please enter your preferred event date.");
+        }
+        if (location === "") {
+          errors.push("Please enter your event location or area.");
+        }
+        if (!agreed) {
+          errors.push("Please tick the box to acknowledge the 20% deposit policy.");
+        }
+
+        errorBox.innerHTML = "";
+        summaryDiv.innerHTML = "";
+
+        if (errors.length > 0) {
+          successBox.style.display = "none";
+          errorBox.style.display = "block";
+          var heading = document.createElement("strong");
+          heading.appendChild(document.createTextNode("Please complete the required details:"));
+          errorBox.appendChild(heading);
+
+          for (var i = 0; i < errors.length; i++) {
+            var errP = document.createElement("p");
+            errP.style.marginTop = "4px";
+            errP.appendChild(document.createTextNode("- " + errors[i]));
+            errorBox.appendChild(errP);
+          }
+          return;
+        }
+
+        errorBox.style.display = "none";
+
+        var depositNote = "20% upon confirmed quote";
+        if (service === "Sports Coverage") {
+          depositNote = "From RM30.00 (20% of RM150.00 starting rate)";
+        } else if (service === "Wedding Coverage") {
+          depositNote = "From RM170.00 (20% of RM850.00 starting rate)"; 
+        }
+        addSummaryLine(summaryDiv, "Full Name", name);
+        addSummaryLine(summaryDiv, "Phone / WhatsApp", phone);
+        addSummaryLine(summaryDiv, "Email", email);
+        addSummaryLine(summaryDiv, "Service", service);
+        addSummaryLine(summaryDiv, "Preferred Date", eventDate);
+        addSummaryLine(summaryDiv, "Location", location);
+        addSummaryLine(summaryDiv, "Estimated Deposit", depositNote);
+        if (notes !== "") {
+          addSummaryLine(summaryDiv, "Additional Notes", notes);
+        }
+
+        var waMessage =
+          "Hi Syafgraphy, I would like to enquire about a booking:\n" +
+          "Name: " + name + "\n" +
+          "Phone: " + phone + "\n" +
+          "Email: " + email + "\n" +
+          "Service: " + service + "\n" +
+          "Preferred Date: " + eventDate + "\n" +
+          "Location: " + location + "\n" +
+          "Deposit Note: " + depositNote;
+
+        if (notes !== "") {
+          waMessage += "\nNotes / Add-Ons: " + notes;
+        }
+
+        var waNumber = ""; // Optional: masukkan no. WhatsApp Syafgraphy tanpa '+' (cth: 60123456789)
+        var waFloat = document.getElementById("whatsapp-float");
+        if (!waNumber && waFloat) {
+          var floatHref = waFloat.getAttribute("href") || "";
+          var phoneMatch = floatHref.match(/(?:wa\.me\/|phone=)(\d+)/);
+          if (phoneMatch) {
+            waNumber = phoneMatch[1];
+          }
+        }
+
+        var waUrl = waNumber
+          ? "https://wa.me/" + waNumber + "?text=" + encodeURIComponent(waMessage)
+          : "https://wa.me/?text=" + encodeURIComponent(waMessage);
+
+        waLink.setAttribute("href", waUrl);
+        successBox.style.display = "block";
+      });
+
+      if (resetBtn) {
+        resetBtn.addEventListener("click", function () {
+          errorBox.style.display = "none";
+          errorBox.innerHTML = "";
+          successBox.style.display = "none";
+          summaryDiv.innerHTML = "";
+          waLink.setAttribute("href", "#");
+        });
+      }
+    })();
+    //]]>
+  </script>
+</body>
+</html>
